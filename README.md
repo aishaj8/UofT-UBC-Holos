@@ -1,8 +1,8 @@
 [![fr-CA](https://img.shields.io/badge/lang-fr--CA-green.svg)](https://github.com/holos-aafc/Holos/blob/main/README.fr-CA.md)
 
-# Holos-UPA: a University of Toronto and University of British Columbia collaborative pilot version of Holos, designed for urban and peri-urban agriculture (UPA)
+# UofT-UBC-Holos-: a University of Toronto and University of British Columbia collaborative version of Holos. 
 
-This is an independent fork of [Holos](https://github.com/holos-aafc/Holos), developed by Agriculture and Agri-Food Canada (AAFC). It pilots new capabilities for urban and peri-urban agriculture (UPA). It is not an official AAFC release. Changes are made with the Holos developers' knowledge and are intended to be offered back for merging. For the official model, use the AAFC repository.
+This is an independent fork of [Holos](https://github.com/holos-aafc/Holos), developed by Agriculture and Agri-Food Canada (AAFC). It pilots new capabilities for horticulture. It is not an official AAFC release. Changes are made with the Holos developers' knowledge and are intended to be offered back for merging. For the official model, use the AAFC repository.
 
 Holos is a whole-farm model and software program that estimates greenhouse gas (GHG) emissions based on information entered for individual farms. The main purpose of Holos is to test possible ways of reducing GHG emissions from farms and is available at no cost to users.
 
@@ -12,7 +12,7 @@ Once information is entered into the program, Holos estimates carbon dioxide, ni
 
 We welcome feedback from researchers, farmers and industry to help us improve this software. For more information on Holos, please contact Holos@agr.gc.ca.
 
-# What's new in Holos-UPA" section: 
+# What's new in the UofT-UBC-Holos" section: 
 In progress, please stay tuned! 
 
 # How to Contribute
