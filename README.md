@@ -1,6 +1,6 @@
 [![fr-CA](https://img.shields.io/badge/lang-fr--CA-green.svg)](https://github.com/holos-aafc/Holos/blob/main/README.fr-CA.md)
 
-# UofT-UBC-Holos-: a University of Toronto and University of British Columbia collaborative version of Holos. 
+# UofT-UBC-Holos: a University of Toronto and University of British Columbia collaborative version of Holos. 
 
 This is an independent fork of [Holos](https://github.com/holos-aafc/Holos), developed by Agriculture and Agri-Food Canada (AAFC). It pilots new capabilities for horticulture. It is not an official AAFC release. Changes are made with the Holos developers' knowledge and are intended to be offered back for merging. For the official model, use the AAFC repository.
 
